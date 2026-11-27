@@ -11,20 +11,6 @@ React, Next.js, React Native, TypeScript, Node, Python, FastAPI, Java & Spring B
 
 <p><a href="https://x.com/ashustoshahni"><img src="./assets/links/x.svg" alt="X" height="28"></a></p>
 
-#### Selected work
-
-- **[OpsMind-AI](https://github.com/ashusahni/OpsMind-AI)**  
-- **[Ops-mind](https://github.com/ashusahni/Ops-mind)**  
-  <sub>JavaScript</sub>
-- **[meet-pilot](https://github.com/ashusahni/meet-pilot)**  
-  <sub>Python</sub>
-- **[kfm-Lms-](https://github.com/ashusahni/kfm-Lms-)** — Fit Karnataka Mission (KFM)  
-  <sub>PHP</sub>
-- **[yhcare-wellness-hub](https://github.com/ashusahni/yhcare-wellness-hub)**  
-  <sub>TypeScript</sub>
-- **[talenttank-ai](https://github.com/ashusahni/talenttank-ai)**  
-  <sub>TypeScript</sub>
-
 #### Stack
 
 <p>
