@@ -1,13 +1,13 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pulsar-header-dark.svg">
-  <img alt="Ashutosh — Developer at Anovation. I build web and mobile products — and I live in DevOps, cloud and security. Ridgeline of 1,204 contributions over the last 12 months, one ridge per month." src="./assets/pulsar-header-light.svg" width="100%">
+  <img alt="Ashutosh — Developer at Anovation. Web, mobile, AI/ML and automations — plus DevOps, cloud and security. Ridgeline of 1,204 contributions over the last 12 months, one ridge per month." src="./assets/pulsar-header-light.svg" width="100%">
 </picture>
 </p>
 
-**Ashutosh** — Developer at Anovation. I build web and mobile products — and I live in DevOps, cloud and security.
+**Ashutosh** — Developer at Anovation. Web, mobile, AI/ML and automations — plus DevOps, cloud and security.
 
-React, Next.js, React Native, TypeScript, Node, Python, FastAPI, Java & Spring Boot. Curious about networking, cybersecurity and the whole IT / DevOps / cloud stack.
+React, Next.js, React Native, TypeScript, Node, Python, FastAPI, Java & Spring Boot. Into AI/ML, automations and data-driven products — plus the whole IT / DevOps / cloud stack, from networking to cybersecurity.
 
 <p><a href="https://x.com/ashustoshahni"><img src="./assets/links/x.svg" alt="X" height="28"></a></p>
 
